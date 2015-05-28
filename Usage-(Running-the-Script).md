@@ -17,5 +17,6 @@ On MAC OSX ssh-copy-id can be installed with HomeBrew. Since I am not an expert 
 
 1. First, clone, or unzip the most recent stable release from the release section to your home folder (or wherever you prefer).
 2. Open the unzipped, or cloned directory (considering this should be done from the terminal, you should `cd autostart-media-*` in whichever directory you chose to place it in.
-3. Run sortscriptbuilder.sh
-4. You're Done! 
+3. Type `sudo bash sortscriptbuilder.sh` in the terminal, and enter your sudo password.
+4. Follow the script, and locate your final script in the output folder you chose.
+5. You're Done! 
